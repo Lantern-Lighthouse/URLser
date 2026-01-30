@@ -27,7 +27,7 @@ class URLser
      * @param string $TLDs List of top-level-domains
      * @return string[]
      */
-    private static function splitDomain($host, string $TLDs = this::TopLevelDomains): array
+    private static function splitDomain($host, string $TLDs = self::TopLevelDomains): array
     {
         $parts = explode('.', $host);
         $index = count($parts) - 1;
